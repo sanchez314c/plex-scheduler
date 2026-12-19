@@ -29,3 +29,9 @@ legacy/
 *.swp
 *.swo
 *~
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
